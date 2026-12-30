@@ -1,0 +1,1 @@
+{"_comment":"EXAMPLE ONLY — no real wallets, nobody here is claimed proven. Copy to leaders.json, add hand-verified leader wallets with real stats from a PnL provider, then set LEADERS_FILE to its path. Entries without stats stay unranked; entries whose stats fail the plan §5 gates stay unranked too.","leaders":[]}

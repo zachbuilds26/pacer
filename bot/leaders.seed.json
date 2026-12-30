@@ -1,0 +1,479 @@
+{
+  "_comment": "Hand-verified seed leaders, round 1 + round 2 expansion checked 2026-12-27. TIER 1 RANKED: largestWinUsd present = every gate verified. TIER 2 WATCHLIST: largestWinUsd withheld/absent = unranked by design, higher risk, see notes. Numbers verified against public wallet analytics + RPC checks; see ../docs/LEADERS.md. Stats go stale: refresh before relying on them.",
+  "leaders": [
+    {
+      "notes": "public analytics copy check: copyable. 29 closed (22W/7L), best token +$22.61K, largest drop $0, median hold 2.1h. WARNING: wallet only 3 days old, active 4/30 days, 34 buys vs 3,617 sells \u2014 thin history, treat as unproven despite passing gates.",
+      "source": "Public wallet analytics (30d)",
+      "stats": {
+        "closedTrades": 29,
+        "largestWinUsd": 22610,
+        "lastTradeAt": "2026-12-26T23:55:00Z",
+        "maxDrawdownUsd": 0,
+        "medianHoldMinutes": 126,
+        "realizedPnlUsd30d": 142200,
+        "winRate": 0.76
+      },
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "verifiedAt": "2026-12-27",
+      "wallet": "7hTr2S7zQv3k3ZEezuuTE9UgAY3gDhTuZWAuGQJtrgdD"
+    },
+    {
+      "notes": "public analytics copy check: copyable. 59 closed (25W/34L), best token QRL +$17.36K, largest drop $1.46K, typical hold 28m, wallet 33d old, best day 43% of profit.",
+      "source": "Public wallet analytics (30d)",
+      "stats": {
+        "closedTrades": 59,
+        "largestWinUsd": 17360,
+        "lastTradeAt": "2026-12-26T16:15:00Z",
+        "maxDrawdownUsd": 1460,
+        "medianHoldMinutes": 28,
+        "realizedPnlUsd30d": 99950,
+        "winRate": 0.42
+      },
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "verifiedAt": "2026-12-27",
+      "wallet": "7AwokbojJECWfn34w9zNRq1fXxnFVFbJpMUgfnUyWXq4"
+    },
+    {
+      "notes": "public analytics copy check: copyable. 226 closed coins (172W/54L), best token INSTAR +$13.87K, largest drop in realized profit $8.08K used as maxDrawdownUsd, typical hold 10.5h avg (47m typical on 7d copy list), wallet 338d old. RPC latest signature 2026-12-27T12:45Z.",
+      "source": "Public wallet analytics (30d) + public RPC activity check",
+      "stats": {
+        "avgHoldMinutes": 630,
+        "closedTrades": 226,
+        "largestWinUsd": 13870,
+        "lastTradeAt": "2026-12-27T02:09:00Z",
+        "maxDrawdownUsd": 8080,
+        "medianHoldMinutes": 630,
+        "realizedPnlUsd30d": 87180,
+        "winRate": 0.76
+      },
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "verifiedAt": "2026-12-27",
+      "wallet": "FRT8YuLJ9q8PPX2o4RUiJ9hWL427hNmMJ2M6JdgGgzwK"
+    },
+    {
+      "wallet": "Bp1DVXsQ1NNb2vMNowPvwiU3bWaw5AepbS9t3cMAeuwX",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "PROMOTED to ranked 2026-12-27: largest win verified on public analytics (best token DMR +$22.11K = 38% of profit), copy check copyable, no launcher flag. public analytics definitions (completed swaps, 97 closed 46W/51L, typical hold 9.5h) differ from public analytics round-1 figures (+$39,145.86/64%/25 tokens) \u2014 series not mixed; public analytics used. 661 trades/30d.",
+      "stats": {
+        "realizedPnlUsd30d": 57700,
+        "winRate": 0.47,
+        "closedTrades": 97,
+        "maxDrawdownUsd": 3930,
+        "medianHoldMinutes": 570,
+        "largestWinUsd": 22110,
+        "lastTradeAt": "2026-12-25T22:48:00Z"
+      }
+    },
+    {
+      "wallet": "7VWURDd2oWuNsqWtfHkJzmHjF3xB2vUKoFqQ1uptfMDQ",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "public analytics copyable, no launcher flag (99-list screened). 110W/32L, best Pnut +$11.67K (45%), median hold 1.9h. WARNING: wallet 18d old \u2014 thin history.",
+      "stats": {
+        "realizedPnlUsd30d": 25760,
+        "winRate": 0.77,
+        "closedTrades": 142,
+        "maxDrawdownUsd": 4030,
+        "medianHoldMinutes": 114,
+        "avgHoldMinutes": 51,
+        "largestWinUsd": 11670,
+        "lastTradeAt": "2026-12-27T08:50:00Z"
+      }
+    },
+    {
+      "notes": "public analytics best-to-copy #1 on 2026-12-27, copy check: copyable. 27 closed (20W/7L), best token Santa +$11.52K, largest drop $2.78K, median hold 36m. WARNING: wallet 3 days old, best day 65% of profit \u2014 thin history. RPC latest signature 2026-12-27T02:54Z.",
+      "source": "Public wallet analytics (30d) + public RPC activity check",
+      "stats": {
+        "avgHoldMinutes": 120,
+        "closedTrades": 27,
+        "largestWinUsd": 11520,
+        "lastTradeAt": "2026-12-27T02:50:00Z",
+        "maxDrawdownUsd": 2780,
+        "medianHoldMinutes": 36,
+        "realizedPnlUsd30d": 25660,
+        "winRate": 0.74
+      },
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "verifiedAt": "2026-12-27",
+      "wallet": "d9dTgpijFDCL3RUJWkfUzZ2uAVAxkMGjYo2T5eZWbYq"
+    },
+    {
+      "wallet": "4pYEFjkYhRWbgyAxRwB8T7LceKRoocntUd39o2SDFPgo",
+      "source": "Public wallet analytics (30d) + public RPC activity check",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "public analytics copy check: copyable, score 85/A, wallet 352d old (most human-paced candidate). 24 closed (15W/9L), best token PLAY +$10.28K = 54% of profit (under the 60% gate, but concentrated), largest drop $567.28, median hold 3.5h / typical 1.0d. RPC latest signature 2026-12-27T09:01Z matches last trade.",
+      "stats": {
+        "realizedPnlUsd30d": 18960,
+        "winRate": 0.63,
+        "closedTrades": 24,
+        "maxDrawdownUsd": 567.28,
+        "medianHoldMinutes": 210,
+        "avgHoldMinutes": 1440,
+        "largestWinUsd": 10280,
+        "lastTradeAt": "2026-12-27T09:01:00Z"
+      }
+    },
+    {
+      "wallet": "EwPetzLtH8xPfPZWZZVUrE8ZAqeABtQNwCS63UPNdjQf",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "public analytics copyable. 22W/7L, best KISS +$1.05K (13%), median hold 9m. WARNING: wallet 9d old; 36 buys vs 643 sells (sell-slicing).",
+      "stats": {
+        "realizedPnlUsd30d": 8130,
+        "winRate": 0.76,
+        "closedTrades": 29,
+        "maxDrawdownUsd": 104.85,
+        "medianHoldMinutes": 9,
+        "avgHoldMinutes": 66,
+        "largestWinUsd": 1050,
+        "lastTradeAt": "2026-12-27T03:37:00Z"
+      }
+    },
+    {
+      "wallet": "3hsMexuE5AKzuW2bjMEqetdUaHnG16fBf7jSSsvjMWiW",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "public analytics copyable. 24W/9L, best CatFi +$2.39K (35%), median hold 42m, wallet 46d old.",
+      "stats": {
+        "realizedPnlUsd30d": 6740,
+        "winRate": 0.73,
+        "closedTrades": 33,
+        "maxDrawdownUsd": 109.22,
+        "medianHoldMinutes": 42,
+        "avgHoldMinutes": 2592,
+        "largestWinUsd": 2390,
+        "lastTradeAt": "2026-12-26T11:01:00Z"
+      }
+    },
+    {
+      "wallet": "7SP6dkruYvbXVoFLkd1zqghLjtKzAqKfQhz93a65yWwr",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "public analytics copyable. 15W/6L (only 21 closed), best SWOLF +$2.65K (48%), median hold 2.0d, wallet 79d old.",
+      "stats": {
+        "realizedPnlUsd30d": 5570,
+        "winRate": 0.71,
+        "closedTrades": 21,
+        "maxDrawdownUsd": 140.57,
+        "medianHoldMinutes": 2880,
+        "avgHoldMinutes": 1872,
+        "largestWinUsd": 2650,
+        "lastTradeAt": "2026-12-24T21:18:00Z"
+      }
+    },
+    {
+      "wallet": "8JWx2gV9WnhdrZGTsi3hwfaAiiS2K51HtAQ3jFZPC3D4",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "public analytics copyable. 24W/10L, best OOPS +$1.28K (26%), median hold 1.1h, wallet 205d old.",
+      "stats": {
+        "realizedPnlUsd30d": 4930,
+        "winRate": 0.71,
+        "closedTrades": 34,
+        "maxDrawdownUsd": 274.52,
+        "medianHoldMinutes": 66,
+        "avgHoldMinutes": 516,
+        "largestWinUsd": 1280,
+        "lastTradeAt": "2026-12-27T08:14:00Z"
+      }
+    },
+    {
+      "wallet": "ESgTVNPhc9xv6Qu4BoH8jivQh86SEMrX52fMvtz5E84U",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks",
+        "maxDrawdownUsd"
+      ],
+      "notes": "public analytics copyable, swing trader, found as repeat top trader on 2+ tokens. 76W/49L, best SI +$796.97 (17%), typical hold 2.2d (median not published; typical used per round-1 precedent), avg buy $127.83. One scanner notes bundle involvement on 1 token.",
+      "stats": {
+        "realizedPnlUsd30d": 4790,
+        "winRate": 0.61,
+        "closedTrades": 125,
+        "medianHoldMinutes": 3168,
+        "avgHoldMinutes": 3168,
+        "largestWinUsd": 796.97,
+        "lastTradeAt": "2026-12-23T16:03:00Z"
+      }
+    },
+    {
+      "wallet": "9HvHbJ9F8cNp31ifLwaMW2mpwSMZVTBZn7oHiKuU42Jn",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "public analytics copyable, score 81/A. 43W/16L, best GROKTIMUS +$1.45K (34%), median hold 3.5h, wallet 137d old.",
+      "stats": {
+        "realizedPnlUsd30d": 4240,
+        "winRate": 0.73,
+        "closedTrades": 59,
+        "maxDrawdownUsd": 518.4,
+        "medianHoldMinutes": 210,
+        "avgHoldMinutes": 1206,
+        "largestWinUsd": 1450,
+        "lastTradeAt": "2026-12-27T02:42:00Z"
+      }
+    },
+    {
+      "wallet": "EUQw2uY4ncqtCfUWCMc1PmTc5Vws6yvRHL54Wkekypka",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "PROMOTED to ranked 2026-12-27: largest win verified on public analytics (best token BADGER +$700.12 = 19% of profit), copyable, no launcher flag. public analytics (223 closed 138W/85L, typical hold 4.5h, last trade Dec 24) vs public analytics round-1 (+$3,079.84/42.9%/219, last swap Dec 26) definitions differ; public analytics used. 1,450 trades/30d \u2014 high frequency, copy will not follow every buy.",
+      "stats": {
+        "realizedPnlUsd30d": 3610,
+        "winRate": 0.62,
+        "closedTrades": 223,
+        "maxDrawdownUsd": 173.3,
+        "medianHoldMinutes": 270,
+        "largestWinUsd": 700.12,
+        "lastTradeAt": "2026-12-24T01:40:00Z"
+      }
+    },
+    {
+      "wallet": "6ycdW4GxoksV4YyB33mBCvADt6epD5Vwhxgvzp9oycH3",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "public analytics copyable. 37W/9L, best KIN3TIQ +$1.18K (33%), median hold 9m, wallet 29d old.",
+      "stats": {
+        "realizedPnlUsd30d": 3600,
+        "winRate": 0.8,
+        "closedTrades": 46,
+        "maxDrawdownUsd": 0,
+        "medianHoldMinutes": 9,
+        "avgHoldMinutes": 36,
+        "largestWinUsd": 1180,
+        "lastTradeAt": "2026-12-22T21:32:00Z"
+      }
+    },
+    {
+      "wallet": "263QrGgWhT9H5diUDqr7nrti5hQgVqyL22ztkrCbNe7F",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "public analytics copyable. 17W/3L (exactly 20 closed), best Punch +$946.72 (31%), median hold 2.4d, wallet 757d old. WARNING: best day 91% of profit.",
+      "stats": {
+        "realizedPnlUsd30d": 3060,
+        "winRate": 0.85,
+        "closedTrades": 20,
+        "maxDrawdownUsd": 2420,
+        "medianHoldMinutes": 3456,
+        "avgHoldMinutes": 1074,
+        "largestWinUsd": 946.72,
+        "lastTradeAt": "2026-12-27T07:47:00Z"
+      }
+    },
+    {
+      "wallet": "QBXhKJbEBGUzPQ6gXpXbTg7ozjWpUQE5jMTmSJTA6cG",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "public analytics copyable, score 81/A. 49W/11L, best Solve +$731.34 (25%), median hold 3.4h, wallet 592d old.",
+      "stats": {
+        "realizedPnlUsd30d": 2940,
+        "winRate": 0.82,
+        "closedTrades": 60,
+        "maxDrawdownUsd": 1410,
+        "medianHoldMinutes": 204,
+        "avgHoldMinutes": 378,
+        "largestWinUsd": 731.34,
+        "lastTradeAt": "2026-12-27T00:40:00Z"
+      }
+    },
+    {
+      "wallet": "9ZwVzmss8pi5XcZjgP65CLupKgUMdg1XhQA5n6fp8bTF",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "PROMOTED to ranked 2026-12-27: largest win verified on public analytics (best token humanso +$506.56 = 18% of profit), copyable, no launcher flag. public analytics (166 closed 98W/68L, typical hold 6.0h) vs public analytics round-1 (+$960.59/47%/100) definitions differ; public analytics used. 1,291 trades/30d \u2014 high frequency.",
+      "stats": {
+        "realizedPnlUsd30d": 2840,
+        "winRate": 0.59,
+        "closedTrades": 166,
+        "maxDrawdownUsd": 714.03,
+        "medianHoldMinutes": 360,
+        "largestWinUsd": 506.56,
+        "lastTradeAt": "2026-12-26T20:35:00Z"
+      }
+    },
+    {
+      "wallet": "E1wBzPvSWNaFiViCr5vGCAeMkZJqj3pWTM8oedSD4QMb",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "public analytics copyable, score 83/A. 42W/11L, best GPRO +$464.61 (18%), median hold 6m, wallet 772d old, small size (avg buy $50.83).",
+      "stats": {
+        "realizedPnlUsd30d": 2580,
+        "winRate": 0.79,
+        "closedTrades": 53,
+        "maxDrawdownUsd": 0.0005,
+        "medianHoldMinutes": 6,
+        "avgHoldMinutes": 11,
+        "largestWinUsd": 464.61,
+        "lastTradeAt": "2026-12-26T23:32:00Z"
+      }
+    },
+    {
+      "wallet": "DETBjF85y7hwhAZy6ybnmkMGNZyqD8Vk7tksQzvSSGKZ",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "public analytics copyable. 29W/8L, best token +$350.96 (14%), median hold 7.3h. WARNING: wallet 9d old.",
+      "stats": {
+        "realizedPnlUsd30d": 2570,
+        "winRate": 0.78,
+        "closedTrades": 37,
+        "maxDrawdownUsd": 536.48,
+        "medianHoldMinutes": 438,
+        "avgHoldMinutes": 420,
+        "largestWinUsd": 350.96,
+        "lastTradeAt": "2026-12-26T12:28:00Z"
+      }
+    },
+    {
+      "wallet": "77x25KPuLYTybWxE6QYKR8TAaoJ8Nm57Jfhydtez8qtu",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "public analytics copyable. 43W/18L, best HALF +$540.40 (23%), median hold 26m, wallet 15d old.",
+      "stats": {
+        "realizedPnlUsd30d": 2370,
+        "winRate": 0.7,
+        "closedTrades": 61,
+        "maxDrawdownUsd": 543.69,
+        "medianHoldMinutes": 26,
+        "avgHoldMinutes": 204,
+        "largestWinUsd": 540.4,
+        "lastTradeAt": "2026-12-26T22:26:00Z"
+      }
+    },
+    {
+      "wallet": "pwZpq97vcUqG5r79PMYJ2rPdJeVfuqdTaxmNvj5KYMR",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "largestWinUsd",
+        "medianHoldMinutes",
+        "profitFactor",
+        "profitableWeeks",
+        "maxDrawdownUsd"
+      ],
+      "notes": "TIER 2 WATCHLIST (unranked, higher risk): public analytics copyable, +$28.34K/45%/464 closed, best bob +$7.33K (26%, observed but field withheld to keep unranked), typical hold 1.0h BUT median hold conflicting across sources (6m Nov article vs 1m15s recent window) \u2014 median >=2m not verified for 30d. 1,814 trades/30d high frequency. Promote only after median-hold verification.",
+      "stats": {
+        "realizedPnlUsd30d": 28340,
+        "winRate": 0.45,
+        "closedTrades": 464,
+        "medianHoldMinutes": 60,
+        "lastTradeAt": "2026-12-24T03:21:00Z"
+      }
+    },
+    {
+      "notes": "TIER 2 WATCHLIST (unranked): analytics page not yet indexed 2026-12-27 (placeholder returned 3x), largest win still unverified; public analytics last trade 2026-12-20 is borderline on 7d recency; 93.8% win rate uncorroborated. UNRANKED: largest single win not verified (positions truncated, 108 not shown). closedTrades = tokens closed (120W/8L of 128; 543 sells). Median hold 11m. History partial (read back to 2026-11-28). Last swap shown 2026-12-20T18:21Z; RPC latest signature 2026-12-27T12:44Z (may not be a swap).",
+      "source": "Public wallet analytics (30d, bot-filtered) + public RPC activity check",
+      "stats": {
+        "closedTrades": 128,
+        "lastTradeAt": "2026-12-20T18:21:00Z",
+        "medianHoldMinutes": 11,
+        "realizedPnlUsd30d": 7190.85,
+        "winRate": 0.938
+      },
+      "unknowns": [
+        "largestWinUsd",
+        "profitFactor",
+        "maxDrawdownUsd",
+        "profitableWeeks"
+      ],
+      "verifiedAt": "2026-12-27",
+      "wallet": "6b7q8ZXZkawbaj7SgRxbNs17VMLU8M4YzcPKCBLquCNH"
+    },
+    {
+      "wallet": "64aa2xMfzCZpjHD6WvkNtFEaqFmzaEEm5oHn9US7szyR",
+      "source": "Public wallet analytics (30d)",
+      "verifiedAt": "2026-12-27",
+      "unknowns": [
+        "largestWinUsd",
+        "profitFactor",
+        "profitableWeeks"
+      ],
+      "notes": "TIER 2 WATCHLIST (unranked, higher risk): passes numeric gates (30W/12L, best MPLX +$960.68 = 25%, observed but withheld) BUT largest drop $7.83K is >2x the +$3.8K profit, best day = 100% of profit, ROI +1.2% \u2014 drawdown profile too ugly to rank. Median hold 42m, wallet 29d old.",
+      "stats": {
+        "realizedPnlUsd30d": 3800,
+        "winRate": 0.71,
+        "closedTrades": 42,
+        "maxDrawdownUsd": 7830,
+        "medianHoldMinutes": 42,
+        "avgHoldMinutes": 126,
+        "lastTradeAt": "2026-12-26T23:01:00Z"
+      }
+    }
+  ]
+}
